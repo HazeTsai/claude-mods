@@ -1,6 +1,6 @@
 {
   "name": "claude-mods",
-  "owner": { "name": "JiaMauJian" },
+  "owner": { "name": "HazeTsai" },
   "plugins": [
     {
       "name": "usage-meter",

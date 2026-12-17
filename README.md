@@ -23,13 +23,13 @@ ctx 31% ▬▬▬───   5h 8% ▬────   wk 1% ─────
 在 Claude Code 終端機的輸入框：
 
 ```
-/plugin install usage-meter --marketplace JiaMauJian/claude-mods
+/plugin install usage-meter --marketplace HazeTsai/claude-mods
 ```
 
 從 shell：
 
 ```bash
-claude plugin install usage-meter --marketplace JiaMauJian/claude-mods
+claude plugin install usage-meter --marketplace HazeTsai/claude-mods
 ```
 
-桌面 App（`/plugin` 無法使用時）：點輸入框旁的 **+** → Plugins → Add marketplace，輸入 `JiaMauJian/claude-mods`，再 Add plugin。
+桌面 App（`/plugin` 無法使用時）：點輸入框旁的 **+** → Plugins → Add marketplace，輸入 `HazeTsai/claude-mods`，再 Add plugin。
