@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "JiaMauJian" },
+  "plugins": [
+    {
+      "name": "usage-meter",
+      "source": "./plugins/usage-meter",
+      "description": "顯示 context、5 小時 session 與每週用量"
+    }
+  ]
+}
