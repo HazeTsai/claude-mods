@@ -83,7 +83,6 @@ export const register: Register = on => {
     const u = toUsage(now.context, now.rateLimits, await compactWindow($))
     await update($, usage, () => u)
     $.ui.status(statusText(u))
-    void $.ui.open({ id: PANE, title: TITLE })
     return next(e)
   })
 

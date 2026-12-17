@@ -1,1 +1,1 @@
-{ "name": "usage-meter", "version": "0.1.0", "description": "顯示 context、5 小時 session 與每週用量", "types": "./types/index.d.ts" }
+{ "name": "usage-meter", "version": "0.1.1", "description": "顯示 context、5 小時 session 與每週用量", "types": "./types/index.d.ts" }
